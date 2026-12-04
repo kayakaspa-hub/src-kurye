@@ -121,6 +121,18 @@ svg .lbl{paint-order:stroke;stroke:var(--bg);stroke-width:4px;font:600 15px Barl
 .hero{background:var(--ink);color:var(--bg);border-radius:16px;padding:22px;text-align:center}
 .hero .big{font-size:64px;color:var(--yel)}
 
+.seg2{display:flex;gap:3px;margin:8px 0 6px}
+.seg2 a{min-width:0;text-decoration:none;color:#fff;display:block}
+.seg2 i{display:block;height:10px;border-radius:5px;background:rgba(255,255,255,.2)}
+.seg2 a.on i{background:#22c55e}
+.seg2 a.nx i{background:rgba(255,138,61,.35);box-shadow:inset 0 0 0 2px var(--org)}
+.seg2 span{display:block;text-align:center;font:700 12px Barlow,sans-serif;margin-top:4px;opacity:.55}
+.seg2 a.on span{opacity:1}
+.seg2 a.nx span{opacity:1;color:var(--org)}
+.seg2i{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin:4px 0 12px}
+.seg2i span{opacity:.88;min-width:0}
+.seg2i>b{white-space:nowrap}
+.hero .cta{min-height:42px;padding:8px 16px;background:linear-gradient(135deg,var(--org),var(--org2));color:#fff;border:0;font-size:15px}
 /* PREMIUM TEMA: derin turkuaz + turuncu */
 .bar{background:linear-gradient(135deg,var(--deep) 0%,var(--deep2) 100%)!important;color:#fff!important;box-shadow:0 2px 14px rgba(11,61,66,.25)}
 .bar small{opacity:.8}
@@ -986,9 +998,9 @@ function ana(){
   top('SRC Kurye','Sınava hazırlık uygulaması');
   scr.innerHTML=`<div class="hero" style="text-align:left"><div style="font:800 28px/1.1 'Barlow Condensed',sans-serif;color:var(--org)">SRC Kurye yazılı sınavına çalış</div>
   <p style="margin:8px 0 14px;opacity:.85">MEB'in resmi SRC Kurye Kurs Programı'ndaki 11 üniteye göre ders notları, ${POOL.length} soruluk havuz, oyun ve 40 soruluk deneme sınavı.</p>
-  <div class="prog" style="background:rgba(255,255,255,.18)"><div style="width:${n/11*100}%;background:var(--yel)"></div></div>
-  <p style="margin:4px 0 14px;font-weight:700">${n} / 11 ünite tamamlandı</p>
-  <div class="row" style="margin-top:0"><a class="btn" style="background:linear-gradient(135deg,var(--org),var(--org2));color:#fff;border-color:transparent" href="#${next?'ders-'+next.k:'sinav'}">${next?'Çalışmaya devam et':'Deneme sınavına gir'}</a><a class="btn ghost" style="color:var(--bg);border-color:var(--bg)" href="#oyun">Oyun</a></div></div>
+  <div class="seg2" aria-label="Ünite ilerlemesi">${U.map(u=>{const ok=done[u.k]!==undefined,nx=next&&next.k===u.k;return`<a href="#ders-${u.k}" style="flex:${u.h}" class="${ok?'on':''} ${nx?'nx':''}" title="${u.t}"><i></i><span>${u.k}</span></a>`}).join('')}</div>
+  <div class="seg2i"><span>${next?`Sıradaki: <b>${next.k}. ${next.kisa}</b>`:'Bütün üniteler işlendi'}</span><b>%${Math.round(U.filter(u=>done[u.k]!==undefined).reduce((a,u)=>a+u.h,0)/U.reduce((a,u)=>a+u.h,0)*100)} · ${n}/11</b></div>
+  <a class="btn full cta" href="#${next?'ders-'+next.k:'sinav'}">${next?'Çalışmaya devam et':'Deneme sınavına gir'}</a></div>
 
   <div class="card" style="margin-top:14px"><h3>Bu uygulama neye göre hazırlandı?</h3>
   <ol class="steps" style="margin-top:4px">
