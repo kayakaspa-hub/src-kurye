@@ -133,6 +133,26 @@ svg .lbl{paint-order:stroke;stroke:var(--bg);stroke-width:4px;font:600 15px Barl
 .seg2i span{opacity:.88;min-width:0}
 .seg2i>b{white-space:nowrap}
 .hero .cta{min-height:42px;padding:8px 16px;background:linear-gradient(135deg,var(--org),var(--org2));color:#fff;border:0;font-size:15px}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:16px 0}
+.toc ol{margin:8px 0 0;padding-left:22px;columns:1}
+.toc li{margin:4px 0}
+.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.long{margin:26px 0;max-width:70ch}
+.long h3{font-size:24px;padding-top:6px;border-top:3px solid var(--org);display:inline-block;margin-bottom:10px}
+.long h4{font:800 18px "Barlow Condensed",sans-serif;margin:16px 0 6px;color:var(--deep2)}
+.long p{margin:8px 0}
+.long ul,.long ol{padding-left:22px;margin:8px 0}
+.long li{margin:5px 0}
+.tbl{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0;background:var(--card);border-radius:12px;overflow:hidden}
+.tbl th{background:var(--deep);color:#fff;text-align:left;padding:8px 10px;font-weight:700}
+.tbl td{padding:8px 10px;border-top:1px solid var(--line);vertical-align:top}
+.call{border-radius:14px;padding:12px 14px;margin:14px 0;font-size:15px}
+.call>b:first-child{display:block;font:800 17px "Barlow Condensed",sans-serif;margin-bottom:4px}
+.call.dk{background:color-mix(in srgb,var(--org) 13%,var(--card));border-left:4px solid var(--org)}
+.call.dk>b:first-child{color:var(--org2)}
+.call.or{background:color-mix(in srgb,var(--tq) 12%,var(--card));border-left:4px solid var(--tq)}
+.call.or>b:first-child{color:var(--deep2)}
+.xl li{margin:8px 0}
 /* PREMIUM TEMA: derin turkuaz + turuncu */
 .bar{background:linear-gradient(135deg,var(--deep) 0%,var(--deep2) 100%)!important;color:#fff!important;box-shadow:0 2px 14px rgba(11,61,66,.25)}
 .bar small{opacity:.8}
@@ -583,6 +603,214 @@ const QB={
 S.rota=`<svg viewBox="0 0 400 240" role="img" aria-label="Güzergâh planı"><rect width="400" height="240" fill="var(--card)"/><g stroke="var(--line)" stroke-width="12"><path d="M0 74H400M0 178H400M128 0V240M300 0V240"/></g><g stroke="var(--paper)" stroke-width="3" stroke-dasharray="8 8"><path d="M0 74H400M0 178H400M128 0V240M300 0V240"/></g><path d="M70 200C70 130 128 178 128 120S220 74 300 74 330 50 344 38" fill="none" stroke="var(--blue)" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 12"/><circle cx="70" cy="200" r="13" fill="#ff8a3d" stroke="#121315" stroke-width="3"/><path d="M344 8c-14 0-22 10-22 21 0 15 22 35 22 35s22-20 22-35c0-11-8-21-22-21z" fill="var(--red)"/><circle cx="344" cy="29" r="8" fill="#fff"/><rect x="18" y="16" width="70" height="88" rx="6" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/><rect x="38" y="10" width="30" height="12" rx="3" fill="var(--ink)"/><g stroke="var(--mute)" stroke-width="4" stroke-linecap="round"><path d="M30 42h46M30 58h40M30 74h46M30 90h30"/></g><path d="M196 196l10 10 20-22" fill="none" stroke="var(--ok)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 S.adap=`<svg viewBox="0 0 400 240" role="img" aria-label="Yayaya yol veren kurye"><rect width="400" height="240" fill="var(--card)"/><rect y="150" width="400" height="90" fill="var(--road)"/><g fill="#fff"><rect x="196" y="150" width="20" height="90"/><rect x="232" y="150" width="20" height="90"/><rect x="268" y="150" width="20" height="90"/><rect x="304" y="150" width="20" height="90"/></g><rect x="176" y="150" width="6" height="90" fill="#ff8a3d"/><circle cx="262" cy="96" r="12" fill="#c98d5b"/><path d="M262 110v34l-12 26M262 122l14 12M262 144l12 26" stroke="var(--ok)" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="70" cy="204" r="22" fill="#121315"/><circle cx="160" cy="204" r="22" fill="#121315"/><path d="M70 204l40-36h40l10 36" stroke="var(--mute)" stroke-width="7" fill="none"/><path d="M96 172l20-22h34l12 22z" fill="var(--red)"/><rect x="58" y="136" width="44" height="34" rx="4" fill="#ff8a3d" stroke="#121315" stroke-width="2"/><circle cx="140" cy="128" r="16" fill="var(--blue)"/><path d="M204 52c-8-14-30-8-26 8 3 12 26 26 26 26s23-14 26-26c4-16-18-22-26-8z" fill="var(--red)"/></svg>`;
 S.ahilik=`<svg viewBox="0 0 400 240" role="img" aria-label="Terazi ve ahilik"><rect width="400" height="240" fill="var(--card)"/><rect x="194" y="40" width="12" height="160" fill="var(--ink)"/><rect x="140" y="196" width="120" height="16" rx="6" fill="var(--ink)"/><circle cx="200" cy="38" r="12" fill="#ff8a3d" stroke="var(--ink)" stroke-width="3"/><rect x="96" y="56" width="208" height="8" rx="4" fill="var(--ink)"/><g stroke="var(--ink)" stroke-width="2"><path d="M110 64l-30 70M110 64l30 70M290 64l-30 70M290 64l30 70"/></g><path d="M70 134h80a40 22 0 0 1-80 0z" fill="var(--blue)"/><path d="M250 134h80a40 22 0 0 1-80 0z" fill="var(--blue)"/><circle cx="340" cy="190" r="28" fill="var(--red)"/><path d="M328 190l9 9 16-18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+
+const UZ={};
+UZ.B=[
+{id:"giris",h:"Bu ünite neden önemli?",html:`
+<p>Yasal Haklar ve Mesleki Yükümlülükler, SRC Kurye kurs programının en uzun ünitesidir: 25 ders saatinin 5 saati bu üniteye ayrılmıştır. Bu yüzden yazılı sınavda da bu üniteden diğerlerine göre daha çok soru gelmesi beklenir.</p>
+<p>Ünitenin amacı iki yönlüdür. Bir yanda kuryenin <b>hakları</b> vardır: çalışma süresi, dinlenme, izin, ücret, sigorta, iş kazası ve işsizlik halinde korunma. Öbür yanda kuryenin ve kurye işletmesinin <b>yükümlülükleri</b> vardır: gönderiyi kurallara uygun taşımak, müşterinin kişisel verilerini korumak, tüketici haklarına saygı göstermek ve trafik kurallarına uymak.</p>
+<p>Bu ünitede sayılar çok önemlidir. Kaç saat, kaç gün, kaç hafta gibi bilgiler sınavda doğrudan sorulabilir. Sayıları tablolarda topladık; tabloları özellikle dikkatle çalış.</p>
+<div class="call dk"><b>Sınavda dikkat</b>Bu ünitedeki kanun numaralarını karıştırma: <b>4857</b> İş Kanunu, <b>5510</b> Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu, <b>4447</b> İşsizlik Sigortası Kanunu, <b>6698</b> Kişisel Verilerin Korunması Kanunu, <b>6502</b> Tüketicinin Korunması Hakkında Kanun, <b>4925</b> Karayolu Taşıma Kanunu, <b>2918</b> Karayolları Trafik Kanunu.</div>`},
+
+{id:"bicim",h:"Kuryenin çalışma biçimleri",html:`
+<p>Kuryeler iki temel biçimde çalışır ve hakları bu biçime göre değişir. Bu ayrımı anlamak ünitenin geri kalanını anlamanın anahtarıdır.</p>
+<p><b>Bordrolu (işçi) kurye:</b> Bir işletmeyle iş sözleşmesi yapar, işverenin emir ve talimatıyla çalışır, ücret alır. 4857 sayılı İş Kanunu bu kuryeye uygulanır. Sosyal güvenlik bakımından 5510 sayılı Kanun'un 4/a bendi kapsamında sigortalıdır. Halk arasında bu "SSK'lı" çalışmak diye bilinir.</p>
+<p><b>Esnaf (serbest) kurye:</b> Kendi adına ve hesabına çalışır, vergi kaydı vardır, işletmelerle sözleşme yaparak iş alır. İşçi olmadığı için İş Kanunu'ndaki yıllık izin, ihbar süresi gibi işçi hakları ona uygulanmaz. Sosyal güvenlik bakımından 4/b kapsamında, yani "Bağ-Kur'lu" sigortalıdır.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th></th><th>Bordrolu kurye</th><th>Esnaf kurye</th></tr></thead><tbody>
+<tr><td>Sigorta</td><td>4/a (SSK)</td><td>4/b (Bağ-Kur)</td></tr>
+<tr><td>İş Kanunu (4857)</td><td>Uygulanır</td><td>Uygulanmaz</td></tr>
+<tr><td>İş kazası bildirimini kim yapar?</td><td>İşveren</td><td>Kuryenin kendisi</td></tr>
+<tr><td>İşsizlik sigortası</td><td>Kapsamda</td><td>Kapsam dışı</td></tr>
+<tr><td>Trafik, KVKK, tüketici kuralları</td><td>Uyar</td><td>Uyar</td></tr>
+</tbody></table></div>
+<p>Programda özellikle vurgulanan bir nokta: <b>Serbest çalışan kuryelerin de yasal hak ve sorumlulukları vardır.</b> Esnaf kurye İş Kanunu'nun işçi haklarından yararlanmasa da sigortalıdır, iş kazasında korunur ve trafik, kişisel veri ve tüketici kurallarına herkes gibi uymak zorundadır.</p>`},
+
+{id:"sozlesme",h:"İş sözleşmesi",html:`
+<p>İş Kanunu'na göre <b>işçi</b>, bir iş sözleşmesine dayanarak çalışan gerçek kişidir. <b>İşveren</b> ise işçi çalıştıran gerçek veya tüzel kişidir. <b>İş sözleşmesi</b>, işçinin bağımlı olarak iş görmeyi, işverenin de ücret ödemeyi üstlendiği sözleşmedir.</p>
+<h4>Sözleşme türleri</h4>
+<ul><li><b>Belirsiz süreli:</b> Bitiş tarihi yoktur. Kuryelikte en yaygın türdür.</li>
+<li><b>Belirli süreli:</b> Belirli bir iş veya süre için yapılır, süre bitince sona erer.</li>
+<li><b>Tam süreli / kısmi süreli:</b> Kısmi süreli çalışan, tam süreli çalışana göre önemli ölçüde daha az çalışır. Örneğin sadece akşam saatlerinde dağıtım yapan kurye.</li>
+<li><b>Çağrı üzerine çalışma:</b> İşçi, işe ihtiyaç duyuldukça çağrılır.</li>
+<li><b>Deneme süreli:</b> Sözleşmeye deneme süresi konulabilir.</li></ul>
+<h4>Deneme süresi</h4>
+<p>Deneme süresi <b>en çok iki ay</b> olabilir; toplu iş sözleşmesiyle dört aya kadar uzatılabilir. Deneme süresi içinde taraflar sözleşmeyi bildirim süresine uymadan ve tazminatsız feshedebilir, ama işçinin o süre içindeki ücret ve diğer hakları saklıdır.</p>
+<h4>Yazılı şekil</h4>
+<p>Süresi bir yıl ve daha uzun olan iş sözleşmeleri yazılı yapılır. Yazılı sözleşme yapılmayan durumlarda işveren, en geç iki ay içinde işçiye genel ve özel çalışma koşullarını, günlük veya haftalık çalışma süresini, ücreti ve fesih koşullarını gösteren yazılı bir belge vermekle yükümlüdür.</p>
+<div class="call or"><b>Örnek olay</b>Mert bir restoran zincirinde kuryeliğe başladı. Patronu "sözleşmeye gerek yok, güven bize" dedi. Mert iki ay geçmesine rağmen çalışma koşullarını gösteren yazılı bir belge almadı.<br><b>Doğrusu:</b> Mert işverenden çalışma koşullarını, ücretini ve çalışma süresini gösteren yazılı belgeyi istemelidir; bu belge onun hakkıdır. Ayrıca e-Devlet'ten sigortasının yapılıp yapılmadığını kontrol etmelidir.</div>`},
+
+{id:"sure",h:"Çalışma süresi ve dinlenme hakları",html:`
+<p>Kuryelik yorucu bir iştir ve yorgunluk doğrudan kaza riskidir. Bu yüzden dinlenme hakları hem işçi hakkı hem de iş güvenliği konusudur.</p>
+<h4>Çalışma süresi</h4>
+<ul><li>Haftalık çalışma süresi <b>en çok 45 saattir</b>. Taraflar bunu haftanın günlerine farklı şekilde dağıtabilir.</li>
+<li>Günlük çalışma süresi, fazla çalışma dahil <b>11 saati</b> aşamaz.</li>
+<li>Haftalık 45 saati aşan çalışma <b>fazla çalışmadır</b>; her saati için ücret <b>en az %50 zamlı</b> ödenir.</li>
+<li>Fazla çalışma bir yılda toplam <b>270 saati</b> geçemez.</li></ul>
+<h4>Ara dinlenmesi (mola)</h4>
+<p>Günlük çalışmanın ortalama bir zamanında verilen moladır. Bu süreler en azdır, <b>aralıksız</b> verilir ve <b>çalışma süresinden sayılmaz</b>.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th>Günlük çalışma</th><th>En az ara dinlenmesi</th></tr></thead><tbody>
+<tr><td>4 saat veya daha kısa</td><td>15 dakika</td></tr>
+<tr><td>4 saatten fazla, 7,5 saate kadar (7,5 dahil)</td><td>30 dakika</td></tr>
+<tr><td>7,5 saatten fazla</td><td>1 saat</td></tr>
+</tbody></table></div>
+<h4>Hafta tatili</h4>
+<p>Haftanın iş günlerinde çalışmış işçiye, <b>yedi günlük bir zaman dilimi içinde kesintisiz en az 24 saat</b> dinlenme verilir. Hafta tatilinin pazar olması şart değildir; kuryelerde çoğunlukla hafta içi bir gündür.</p>
+<h4>Yıllık ücretli izin</h4>
+<p>İşe başladığı günden itibaren, deneme süresi dahil <b>en az bir yıl</b> çalışan işçi yıllık ücretli izne hak kazanır. İzin hakkından vazgeçilemez.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th>Kıdem (aynı işverende)</th><th>En az yıllık izin</th></tr></thead><tbody>
+<tr><td>1 yıldan 5 yıla kadar (5 yıl dahil)</td><td>14 gün</td></tr>
+<tr><td>5 yıldan fazla, 15 yıldan az</td><td>20 gün</td></tr>
+<tr><td>15 yıl (dahil) ve daha fazla</td><td>26 gün</td></tr>
+<tr><td>18 yaş ve altı ile 50 yaş ve üstü işçiler</td><td>En az 20 gün</td></tr>
+</tbody></table></div>
+<p>İzne denk gelen hafta tatili ve genel tatil günleri izin süresinden sayılmaz. Taraflar anlaşırsa izin, bir bölümü <b>10 günden az olmamak üzere</b> en çok üçe bölünebilir.</p>
+<div class="call dk"><b>Sınavda dikkat</b>"Ara dinlenmesi çalışma süresinden sayılır mı?" Hayır, sayılmaz. "Hafta tatili kaç saattir?" Kesintisiz en az 24 saat. "Yıllık izne hak kazanmak için ne kadar çalışmak gerekir?" Deneme süresi dahil en az 1 yıl.</div>`},
+
+{id:"ucret",h:"Ücret",html:`
+<p>Ücret, işçinin emeğinin karşılığıdır ve yasayla güvence altındadır.</p>
+<ul><li>Ücret <b>en geç ayda bir</b> ödenir. Sözleşmeyle ödeme süresi bir haftaya kadar indirilebilir.</li>
+<li>Ücret, Türk parasıyla ve kural olarak banka hesabına ödenir.</li>
+<li>Ödeme gününden itibaren <b>20 gün içinde</b> zorlayıcı bir neden dışında ücreti ödenmeyen işçi, <b>iş görmekten kaçınabilir</b>. Bu durum grev sayılmaz ve işçi bu nedenle işten çıkarılamaz.</li>
+<li>Fazla çalışma ücreti en az %50 zamlıdır (bir önceki bölüm).</li></ul>
+<div class="call or"><b>Örnek olay</b>Ayşe'nin maaşı her ayın 5'inde yatıyor. Bu ay 28'i olmasına rağmen maaş yatmadı ve işveren bir açıklama yapmadı.<br><b>Doğrusu:</b> Ödeme gününden itibaren 20 gün geçtiği için Ayşe iş görmekten kaçınabilir. Bunu yazılı olarak bildirmesi ve gerekirse Çalışma ve Sosyal Güvenlik Bakanlığı'na (ALO 170) başvurması iyi olur.</div>`},
+
+{id:"fesih",h:"Sözleşmenin sona ermesi",html:`
+<h4>Bildirim (ihbar) süreleri</h4>
+<p>Belirsiz süreli iş sözleşmesini sona erdirmek isteyen taraf, durumu diğer tarafa önceden bildirmek zorundadır. Bu süreler işçinin o işyerindeki çalışma süresine göre değişir ve en azdır; sözleşmeyle artırılabilir.</p>
+<div class="scroll"><table class="tbl"><thead><tr><th>İşçinin çalışma süresi</th><th>Bildirim süresi</th></tr></thead><tbody>
+<tr><td>6 aydan az</td><td>2 hafta</td></tr>
+<tr><td>6 aydan 1,5 yıla kadar</td><td>4 hafta</td></tr>
+<tr><td>1,5 yıldan 3 yıla kadar</td><td>6 hafta</td></tr>
+<tr><td>3 yıldan fazla</td><td>8 hafta</td></tr>
+</tbody></table></div>
+<p>Bildirim süresine uymayan taraf, bu sürenin ücreti tutarında <b>ihbar tazminatı</b> öder. İşveren bildirim süresi içinde işçiye, yeni iş bulması için iş saatleri içinde ve ücret kesmeden <b>günde en az 2 saat iş arama izni</b> vermek zorundadır.</p>
+<h4>Haklı nedenle derhal fesih</h4>
+<p>Bazı durumlarda taraflar bildirim süresini beklemeden sözleşmeyi hemen bitirebilir. Örneğin işçi; ücreti ödenmezse, işveren ona hakaret veya tehditte bulunursa ya da sağlığını tehdit eden koşullar varsa sözleşmeyi derhal feshedebilir. İşveren de işçinin ağır ahlak ve iyi niyet kurallarına aykırı davranışlarında, örneğin hırsızlık veya ciddi güveni kötüye kullanma halinde derhal fesih yapabilir.</p>
+<h4>Kıdem tazminatı</h4>
+<p>Aynı işverende <b>en az bir yıl</b> çalışmış işçinin sözleşmesi, kanunda sayılan hallerde sona ererse işçiye her tam yıl için <b>30 günlük ücreti</b> tutarında kıdem tazminatı ödenir. İşverenin haklı neden olmadan işçiyi çıkarması, işçinin haklı nedenle ayrılması, emeklilik ve askerlik bu hallerdendir. İşçinin kendi isteğiyle haklı bir neden olmadan istifası kural olarak kıdem tazminatı hakkı doğurmaz.</p>
+<div class="call dk"><b>Sınavda dikkat</b>İhbar tazminatı ile kıdem tazminatını karıştırma. <b>İhbar</b> = bildirim süresine uyulmadığında ödenir. <b>Kıdem</b> = en az 1 yıl çalışmış işçiye, her yıl için 30 günlük ücret.</div>`},
+
+{id:"sgk",h:"Sosyal güvenlik ve iş kazası (5510)",html:`
+<p>Sigortalılık kuryenin en önemli güvencesidir. Kaza, hastalık veya ölüm halinde kuryeyi ve ailesini korur.</p>
+<h4>İş kazası nedir? (5510 md. 13)</h4>
+<p>Aşağıdaki durumlardan birinde meydana gelen ve sigortalıyı hemen veya sonradan bedenen ya da ruhen engelli hale getiren olay <b>iş kazasıdır</b>:</p>
+<ol><li>Sigortalının <b>işyerinde bulunduğu sırada</b>,</li>
+<li>İşveren tarafından yürütülen iş nedeniyle; kendi adına çalışan (esnaf) sigortalı ise <b>kendi yürüttüğü iş nedeniyle</b>,</li>
+<li>Sigortalının işveren tarafından <b>görevle başka bir yere gönderilmesi</b> nedeniyle asıl işini yapmaksızın geçen zamanlarda,</li>
+<li>Emziren kadın sigortalının çocuğuna süt vermek için ayrılan zamanlarda,</li>
+<li>Sigortalının, <b>işverence sağlanan bir taşıtla</b> işin yapıldığı yere gidiş gelişi sırasında.</li></ol>
+<p>Kurye için en tipik iş kazası, teslimat sırasında trafikte geçirilen kazadır. Bu kaza ikinci maddeye girer.</p>
+<h4>Bildirim süreleri</h4>
+<div class="scroll"><table class="tbl"><thead><tr><th>Sigortalı</th><th>Kim bildirir?</th><th>Ne zaman?</th></tr></thead><tbody>
+<tr><td>4/a (bordrolu)</td><td>İşveren</td><td>Kolluğa (polis, jandarma) derhal; SGK'ya kazadan sonraki <b>3 iş günü</b> içinde</td></tr>
+<tr><td>4/b (esnaf)</td><td>Kuryenin kendisi</td><td>Rahatsızlığı bildirime engel olmadığı günden sonraki 3 iş günü içinde, <b>en geç 1 ay</b> içinde</td></tr>
+</tbody></table></div>
+<p>Bildirim geç yapılırsa, bildirim tarihine kadar geçen süre için geçici iş göremezlik ödeneği ödenmeyebilir. Bu yüzden kazayı zamanında bildirmek kuryenin kendi çıkarınadır.</p>
+<h4>Meslek hastalığı (5510 md. 14)</h4>
+<p>Sigortalının çalıştığı işin niteliğinden dolayı <b>tekrarlanan bir sebeple</b> veya işin yürütüm şartları yüzünden uğradığı geçici veya sürekli hastalık, bedensel veya ruhsal engellilik halidir. Kuryelikte uzun süre aynı pozisyonda motor kullanmaya bağlı bel ve eklem rahatsızlıkları buna örnek gösterilebilir.</p>
+<h4>Sağlanan haklar (5510 md. 16)</h4>
+<ul><li>Sağlık hizmetleri (tedavi)</li><li><b>Geçici iş göremezlik ödeneği:</b> kurye iyileşene kadar çalışamadığı günler için</li><li><b>Sürekli iş göremezlik geliri:</b> kalıcı bir sakatlık oluşursa</li><li><b>Ölüm geliri:</b> kaza ölümle sonuçlanırsa geride kalan hak sahiplerine</li></ul>
+<p>İş kazası sigortasından yararlanmak için <b>prim günü şartı yoktur</b>. İşe ilk günü başlayan sigortalı kurye de korunur.</p>
+<div class="call or"><b>Örnek olay</b>Esnaf kurye Emre teslimata giderken bir aracın çarpmasıyla bacağını kırdı ve 10 gün hastanede kaldı.<br><b>Doğrusu:</b> Emre 4/b sigortalıdır; kazayı kendisi bildirmelidir. Hastaneden çıkıp bildirim yapabilecek duruma geldiği günden sonraki 3 iş günü içinde ve en geç 1 ay içinde SGK'ya bildirim yapmalıdır.</div>`},
+
+{id:"issizlik",h:"İşsizlik sigortası (4447)",html:`
+<p>İşsizlik sigortası, <b>kendi istek ve kusuru dışında</b> işini kaybeden işçiye belirli bir süre gelir sağlar. Hizmet akdiyle çalışanları kapsar; esnaf (4/b) kuryeler bu sigortanın kapsamında değildir.</p>
+<h4>Hak kazanma şartları</h4>
+<ul><li>İşini kendi istek ve kusuru dışında kaybetmek. Örneğin işveren tarafından haklı neden olmadan çıkarılmak. Kendi isteğiyle istifa eden kural olarak hak kazanamaz.</li>
+<li>Sözleşme sona ermeden önceki <b>son 120 gün</b> prim ödeyerek kesintisiz çalışmış olmak,</li>
+<li>Son <b>3 yıl</b> içinde en az <b>600 gün</b> işsizlik sigortası primi ödemiş olmak,</li>
+<li>İşten ayrıldıktan sonraki <b>30 gün içinde</b> İŞKUR'a şahsen veya elektronik ortamda başvurmak.</li></ul>
+<div class="scroll"><table class="tbl"><thead><tr><th>Son 3 yılda prim günü</th><th>Ödenek süresi</th></tr></thead><tbody>
+<tr><td>600 gün</td><td>180 gün (yaklaşık 6 ay)</td></tr>
+<tr><td>900 gün</td><td>240 gün (yaklaşık 8 ay)</td></tr>
+<tr><td>1080 gün</td><td>300 gün (yaklaşık 10 ay)</td></tr>
+</tbody></table></div>
+<p><b>Ödenek miktarı:</b> Son dört aylık prime esas kazançlara göre hesaplanan günlük ortalama brüt kazancın <b>%40'ıdır</b>. Ancak bu tutar, aylık brüt asgari ücretin <b>%80'ini geçemez</b>. Ödenekten yalnızca damga vergisi kesilir.</p>
+<div class="call dk"><b>Sınavda dikkat</b>600 → 180, 900 → 240, 1080 → 300. Şartlarda "son 120 gün kesintisiz" ve "son 3 yılda 600 gün" birlikte aranır. Başvuru süresi 30 gündür.</div>`},
+
+{id:"kty",h:"Kurye mevzuatı: Karayolu Taşıma Yönetmeliği",html:`
+<p>Kurye faaliyetleri, 4925 sayılı Karayolu Taşıma Kanunu'na dayanan Karayolu Taşıma Yönetmeliği ile düzenlenir. Yönetmelikte 15 Mayıs 2025'te kuryelere özel önemli değişiklikler yapılmıştır.</p>
+<h4>Temel tanımlar</h4>
+<ul><li><b>Kurye:</b> Kurye gönderisini taşıyan kişi veya şoför.</li>
+<li><b>Kurye gönderisi:</b> Tek parçada <b>en fazla 30 kg ve/veya 300 dm³</b> olan, taşıyıcı tarafından tasnif edilmeden ve yeniden paketlenmeden taşınan gönderi.</li>
+<li><b>Kurye işletmecisi:</b> Kurye gönderilerini kendi denetiminde taşıyan veya dağıtan işletme. İl içinde çalışan işletme <b>P1</b>, daha geniş alanda çalışan <b>P2</b> yetki belgesi alır.</li></ul>
+<h4>Kurye ve işletmenin yükümlülükleri</h4>
+<ul><li>Kuryeler <b>kurye faaliyet belgesine</b> sahip olmalıdır.</li>
+<li>Kurye işletmesi çalıştırdığı her kuryeyi <b>kurye listesine</b> kaydeder.</li>
+<li>İşletme, kuryelere mevzuata uygun <b>koruyucu donanım</b> sağlar ve kullanımını denetler. Kuryenin <b>reflektörlü yeleği ve kaskı</b> üzerinde <b>"KURYE"</b> yazısı ve işletmenin <b>U-NET numarası</b> bulunur.</li>
+<li>Teslimi mümkün olmayan bir adrese gönderi <b>kabul edilmez</b>.</li>
+<li>Gönderi için belirli bir saat taahhüt edilmez; <b>makul sürede</b> teslim edilir.</li>
+<li>Teslim edilemeyen gönderi, aksi kararlaştırılmadıysa teslim için öngörülen süre içinde <b>göndericiye iade edilir</b>.</li>
+<li>Gönderi, gönderici ile alıcı bu konuda anlaşmışsa, <b>alıcının isteğiyle açılabilir</b>. Bunun dışında kurye gönderiyi açamaz.</li>
+<li><b>Bozulabilir gıdalar</b> için gerekli önlemler alınır.</li>
+<li>Satışı veya ticareti <b>yasak eşya</b> taşınamaz.</li>
+<li>P1 ve P2 belgelerine kayıtlı motosiklet ve mopedler <b>10 yaşından büyük olamaz</b>.</li></ul>
+<h4>SRC Kurye belgesi</h4>
+<p>Ticari moto kuryelik için SRC Kurye mesleki yeterlilik belgesinin <b>1 Ocak 2027</b>'den itibaren zorunlu olması planlanmaktadır. Belge, MEB onaylı 25 saatlik kursu bitirip yazılı sınavda <b>60 ve üzeri</b> puan alanlara verilir. SRC belgesi sürücü belgesinin <b>yerine geçmez</b>; ikisi birlikte gerekir.</p>
+<div class="call or"><b>Örnek olay</b>Bir müşteri kuryeden, gönderinin içinde ne olduğunu görmek için paketi kapıda açmasını istedi. Gönderici ile alıcı arasında böyle bir anlaşma yok.<br><b>Doğrusu:</b> Kurye gönderiyi açmaz. Açma, ancak gönderici ve alıcı bu konuda anlaşmışsa alıcının isteğiyle mümkündür. Kurye durumu kibarca açıklar, gerekirse işletmeye bildirir.</div>`},
+
+{id:"trafik",h:"Trafikle ilgili yükümlülükler",html:`
+<ul><li>2918 sayılı Karayolları Trafik Kanunu'nun 78. maddesine göre motosiklet sürücüsü ve yolcusu <b>koruyucu başlık (kask)</b> kullanmak zorundadır.</li>
+<li>Kurye yanında <b>sürücü belgesi, araç ruhsatı ve zorunlu trafik sigortası poliçesi</b> bulundurur.</li>
+<li>Motosiklette alkol sınırı <b>0,20 promildir</b>. Kurye için doğru olan sıfırdır.</li>
+<li>Bir yıl içinde 100 ceza puanını ilk kez dolduranın sürücü belgesi <b>2 ay</b>, ikinci kez dolduranın <b>4 ay</b> geri alınır.</li>
+<li>Uyuşturucu veya uyarıcı madde kullandığı tespit edilen sürücünün belgesi <b>5 yıl</b> geri alınır.</li>
+<li>Trafik para cezası tebliğden itibaren <b>1 ay</b> içinde ödenir. Cezaya itiraz, tebliğden itibaren <b>15 gün</b> içinde <b>sulh ceza hâkimliğine</b> yapılır.</li></ul>`},
+
+{id:"riskli",h:"Riskli ve yasak gönderiler",html:`
+<p>Kurye her gönderiyi taşıyamaz. Programda dört tür riskli gönderi sayılır:</p>
+<ol><li><b>Tehlikeli ve yasak maddeler:</b> Patlayıcı, yanıcı, zehirli maddeler ve satışı yasak eşya. Kabul edilmez, işletmeye bildirilir.</li>
+<li><b>Canlı hayvanlar:</b> Hem hayvanın sağlığı hem sürüş güvenliği açısından risklidir; talimata ve mevzuata göre değerlendirilir.</li>
+<li><b>Kırılabilir ve değerli eşyalar:</b> Ayrı, sabit ve korunaklı taşınır; teslimde tutanak önemlidir.</li>
+<li><b>Motosikletin dengesini bozacak yükler:</b> Kurye gönderisi zaten tek parçada 30 kg / 300 dm³ ile sınırlıdır. Bu sınırın altındaki bir yük de dengeyi bozuyorsa taşınmamalıdır.</li></ol>
+<div class="call dk"><b>Sınavda dikkat</b>"Gönderide tehlikeli madde olduğundan şüphelenen kurye ne yapar?" Paketi açmaz; gönderiyi kabul etmez ve işletmeye bildirir.</div>`},
+
+{id:"kvkk",h:"Kişisel verilerin korunması (6698 KVKK)",html:`
+<p><b>Kişisel veri</b>, kimliği belirli veya belirlenebilir bir kişiye ait her türlü bilgidir. Kuryenin her gün gördüğü ad, soyad, adres, telefon numarası, kapı şifresi ve sipariş içeriği kişisel veridir.</p>
+<h4>Kurye pratikte ne yapmalı?</h4>
+<ul><li>Müşteri bilgilerini <b>yalnızca teslimat için</b> kullanır.</li>
+<li>Bilgileri başkasıyla <b>paylaşmaz</b>, ekran görüntüsü alıp saklamaz, sosyal medyada yayınlamaz.</li>
+<li>Telefonunu <b>PIN veya parola</b> ile korur; uygulama şifresini kimseyle paylaşmaz.</li>
+<li>Teslimattan sonra müşteriyi özel amaçla aramaz veya mesaj atmaz.</li>
+<li>Teslimat fotoğrafında yalnızca paket ve teslim yeri görünür; kişilerin yüzü ve ev içi çekilmez.</li></ul>
+<div class="call or"><b>Örnek olay</b>Kurye Can, ünlü bir futbolcunun evine sipariş götürdü ve adresi arkadaş grubunda paylaştı.<br><b>Doğrusu:</b> Bu açık bir kişisel veri ihlalidir. Müşterinin kim olduğu fark etmez; adres yalnızca teslimat için kullanılır, kimseyle paylaşılmaz.</div>`},
+
+{id:"tuketici",h:"Tüketici hakları",html:`
+<p>Kurye, tüketiciye hizmet ulaştıran zincirin son halkasıdır. Program şu tüketici haklarını sayar:</p>
+<ul><li><b>Bilgi edinme hakkı:</b> Tüketici, hizmet hakkında doğru ve eksiksiz bilgi alma hakkına sahiptir. Örneğin gecikme süresi dürüstçe söylenir.</li>
+<li><b>Mahremiyet hakkı:</b> İzinsiz fotoğraf, video çekilmez, sosyal medyada paylaşım yapılmaz.</li>
+<li><b>Güvenlik hakkı:</b> Ürün ve hizmet güvenli olmalıdır; bozulabilir gıda doğru koşullarda taşınır.</li>
+<li><b>Tazminat ve onarım hakkı:</b> Kusurlu ürün veya hizmet karşısında tüketici tazminat ve onarım talep edebilir.</li>
+<li><b>Yanıltıcı reklama karşı korunma hakkı.</b></li>
+<li><b>Şikâyet ve uyuşmazlıkların etkili çözümü:</b> Şikâyet görmezden gelinmez, işletmeye iletilir.</li></ul>`},
+
+{id:"hatalar",h:"Sık yapılan hatalar",html:`
+<ul class="xl"><li><b>"Esnaf kuryeyim, kurallar bana uymaz."</b> Yanlış. Esnaf kurye İş Kanunu'ndaki işçi haklarından yararlanmaz ama trafik, KVKK, tüketici ve kurye mevzuatına herkes gibi uyar.</li>
+<li><b>İş kazasını bildirmemek.</b> Özellikle esnaf kuryeler küçük kazaları bildirmez. Geç bildirim, ödenek hakkını kaybettirebilir.</li>
+<li><b>Sigortasız çalışmayı kabul etmek.</b> Kazada hiçbir güvence kalmaz. e-Devlet'ten sigorta durumu düzenli kontrol edilmelidir.</li>
+<li><b>Paketi "kontrol için" açmak.</b> Kurye gönderiyi açamaz; yalnızca gönderici ve alıcı anlaşmışsa alıcının isteğiyle açılabilir.</li>
+<li><b>Müşteri adresini paylaşmak, ekran görüntüsü almak.</b> KVKK ihlalidir.</li>
+<li><b>Yorgunken çalışmaya devam etmek.</b> Ara dinlenmesi ve hafta tatili haktır, aynı zamanda kaza önlemidir.</li></ul>`},
+
+{id:"ozet",h:"Ünite özeti",html:`
+<div class="scroll"><table class="tbl"><thead><tr><th>Konu</th><th>Akılda tutulacak</th></tr></thead><tbody>
+<tr><td>Haftalık çalışma</td><td>En çok 45 saat; günde en çok 11 saat</td></tr>
+<tr><td>Fazla çalışma</td><td>%50 zamlı; yılda en çok 270 saat</td></tr>
+<tr><td>Ara dinlenmesi</td><td>15 dk / 30 dk / 1 saat</td></tr>
+<tr><td>Hafta tatili</td><td>7 gün içinde kesintisiz en az 24 saat</td></tr>
+<tr><td>Yıllık izin</td><td>14 / 20 / 26 gün</td></tr>
+<tr><td>Deneme süresi</td><td>En çok 2 ay</td></tr>
+<tr><td>Ücret</td><td>En geç ayda bir; 20 gün gecikmede iş görmekten kaçınma</td></tr>
+<tr><td>Bildirim süresi</td><td>2 / 4 / 6 / 8 hafta</td></tr>
+<tr><td>Kıdem tazminatı</td><td>En az 1 yıl; her yıl için 30 günlük ücret</td></tr>
+<tr><td>İş kazası bildirimi</td><td>İşveren 3 iş günü; esnaf en geç 1 ay</td></tr>
+<tr><td>İşsizlik ödeneği</td><td>600 → 180, 900 → 240, 1080 → 300 gün</td></tr>
+<tr><td>Kurye gönderisi</td><td>En fazla 30 kg / 300 dm³</td></tr>
+<tr><td>Yelek ve kask</td><td>"KURYE" yazısı ve U-NET numarası</td></tr>
+<tr><td>Motosiklet yaşı</td><td>P1/P2'de en fazla 10</td></tr>
+</tbody></table></div>`}
+];
 
 const U=[
 {k:"A",t:"Kuryelik Mesleği ile İlgili Temel Bilgiler",kisa:"Meslek ve güvenli sürüş",h:3,ill:"trafik",
@@ -1041,10 +1269,11 @@ function ders(k,tab){
   if(tab!=='test'){
     const leg=LEG[u.ill];
     scr.innerHTML=`<h2>${u.t}</h2>${seg}<div class="pic">${S[u.ill]}${leg?`<ul class="legend">${leg.map((t,j)=>`<li><i>${j+1}</i>${t}</li>`).join('')}</ul>`:''}</div>
-    <p class="intro">${u.intro}</p>${u.sec.map(s=>`<div class="sec"><h3>${s[0]}</h3><ul>${s[1].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')}
+    <p class="intro">${u.intro}</p>${UZ[u.k]?`<nav class="toc"><b>İçindekiler</b><ol>${UZ[u.k].map(x=>`<li><a href="#" data-go="${x.id}">${x.h}</a></li>`).join('')}</ol></nav>${UZ[u.k].map(x=>`<section class="long" id="s-${x.id}"><h3>${x.h}</h3>${x.html}</section>`).join('')}`:u.sec.map(s=>`<div class="sec"><h3>${s[0]}</h3><ul>${s[1].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')}
     <div class="keep"><h3>Akılda tut</h3><ul>${u.keep.map(x=>`<li>${x}</li>`).join('')}</ul></div>
     <div class="sec"><h3 style="font-size:17px">Kaynaklar</h3><ul class="mute" style="font-size:14px">${u.src.map(x=>`<li>${x}</li>`).join('')}</ul></div>
     <a class="btn full" href="#ders-${k}-test">Teste geç</a>`;
+    scr.querySelectorAll('.toc a').forEach(a=>a.onclick=e=>{e.preventDefault();const t=document.getElementById('s-'+a.dataset.go);if(t)scr.scrollTo({top:t.offsetTop-12,behavior:'smooth'})});
     return;
   }
   const qs=shuf(BYU[k]||[]).slice(0,10).map(mk);
